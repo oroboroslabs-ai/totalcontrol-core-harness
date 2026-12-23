@@ -7,7 +7,6 @@
 
 ### 1.6.0
 
-
 - Agent and skills tools are now active on install.
 - The bypass not working in some instances has been fixed.
 
