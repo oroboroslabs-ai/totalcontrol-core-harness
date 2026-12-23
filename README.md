@@ -27,8 +27,8 @@ in this repository. The panel is a total GUI: start and go, no configuration.
 <p align="center"><img src="docs/screens/harness-chat-deep-prime.png" alt="Full harness 1.7.0 landing with Claude 3D" width="820"></p>
 
 <p align="center">
-  <img src="docs/screens/harness-local-tools.png" alt="Harness workspace with tools" width="400">
-  <img src="docs/screens/harness-shell-night-owl.png" alt="Core shell" width="400">
+  <img src="docs/screens/harness-local-tools.png" alt="Skills and Tools workspace with agent tools" width="400">
+  <img src="docs/screens/harness-shell-night-owl.png" alt="Voice panel with harness settings" width="400">
 </p>
 
 <p align="center"><img src="docs/screens/harness-visual-shield.png" alt="Visual data shield" width="400"></p>
