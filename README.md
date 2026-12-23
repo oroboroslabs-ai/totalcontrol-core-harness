@@ -1,3 +1,15 @@
+## Screenshots
+
+<p align="center"><img src="docs/screens/harness-chat-deep-prime.png" alt="Free harness chat with a local model" width="820"></p>
+
+<p align="center">
+  <img src="docs/screens/harness-local-tools.png" alt="Harness workspace with tools" width="400">
+  <img src="docs/screens/harness-shell-night-owl.png" alt="Core shell" width="400">
+</p>
+
+<p align="center"><img src="docs/screens/harness-visual-shield.png" alt="Visual data shield" width="400"></p>
+
+Harness page: <https://oroboroslabs-ai.github.io/anthropic/harness.html>
 # TOTALCONTROL CORE HARNESS
 
 ## Updates — 1.6.0
