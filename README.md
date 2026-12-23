@@ -1,18 +1,12 @@
-## Screenshots
-
-<p align="center"><img src="docs/screens/harness-chat-deep-prime.png" alt="Full harness 1.7.0 landing with Claude 3D" width="820"></p>
-
-<p align="center">
-  <img src="docs/screens/harness-local-tools.png" alt="Harness workspace with tools" width="400">
-  <img src="docs/screens/harness-shell-night-owl.png" alt="Core shell" width="400">
-</p>
-
-<p align="center"><img src="docs/screens/harness-visual-shield.png" alt="Visual data shield" width="400"></p>
-
-Harness page: <https://oroboroslabs-ai.github.io/anthropic/harness.html>
 # TOTALCONTROL CORE HARNESS
 
-## Updates — 1.6.0
+## Updates — 1.7.0
+
+- Full harness line at 1.7.0; Claude 3D entry in the shell.
+- Landing and workspace screenshots refreshed.
+
+### 1.6.0
+
 
 - Agent and skills tools are now active on install.
 - The bypass not working in some instances has been fixed.
@@ -28,6 +22,19 @@ stream results back. Runs entirely on your machine; the gateway binds
 
 The core technology ships blackboxed — compiled bytecode, no engine source
 in this repository. The panel is a total GUI: start and go, no configuration.
+
+## Screenshots
+
+<p align="center"><img src="docs/screens/harness-chat-deep-prime.png" alt="Full harness 1.7.0 landing with Claude 3D" width="820"></p>
+
+<p align="center">
+  <img src="docs/screens/harness-local-tools.png" alt="Harness workspace with tools" width="400">
+  <img src="docs/screens/harness-shell-night-owl.png" alt="Core shell" width="400">
+</p>
+
+<p align="center"><img src="docs/screens/harness-visual-shield.png" alt="Visual data shield" width="400"></p>
+
+Harness page: <https://oroboroslabs-ai.github.io/anthropic/harness.html>
 
 ## Download
 
@@ -75,8 +82,3 @@ machine it runs on.
 - The full HELP & OPERATIONS MANUAL is hosted on our page: <https://oroboroslabs-ai.github.io/anthropic/operations.html>
 - AI installer (this repo): docs/AI-INSTALL.md — raw: <https://raw.githubusercontent.com/oroboroslabs-ai/totalcontrol-core-harness/main/docs/AI-INSTALL.md>
 
-## One-click starters (Q:\\__harness-starters)
-- start-oroboros-anthropic-harness-8792.bat — the FULL PAID hands harness (8792: panel + relay + session)
-- start-totalcontrol-core-free-8792.bat — the FREE core (8792/core; the free product zip)
-- start-oroboros-anthropic-core-harness-8789.bat — the cordis harness set (8789: memory systems + crawlers + doc feed)
-The port law: 8792 = one TotalControl server at a time (the paid hands rig or the free core).

@@ -1,1 +1,1 @@
-TOTALCONTROL CORE HARNESS · release 2026-11-15 · version 1.6.0 · agent and skills active on install · bypass fixed · law: gateway local-only 127.0.0.1 · weights retrieved, never embedded · loop = models only
+TOTALCONTROL CORE HARNESS · release 2026-12-23 · version 1.7.0 · full harness line · Claude 3D in the shell · law: gateway local-only 127.0.0.1 · weights retrieved, never embedded · loop = models only
