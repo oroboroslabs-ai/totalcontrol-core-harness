@@ -1,6 +1,6 @@
 ## Screenshots
 
-<p align="center"><img src="docs/screens/harness-chat-deep-prime.png" alt="Harness landing with the 3D simulator and safety on" width="820"></p>
+<p align="center"><img src="docs/screens/harness-chat-deep-prime.png" alt="Full harness 1.7.0 landing with Claude 3D" width="820"></p>
 
 <p align="center">
   <img src="docs/screens/harness-local-tools.png" alt="Harness workspace with tools" width="400">
